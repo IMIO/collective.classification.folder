@@ -15,6 +15,8 @@ Changelog
   [chris-adam]
 - Removed the select2 pattern class from the folders widget display (mockup "query function not defined" error).
   [chris-adam]
+- Dropped support for Python 3.10.
+  [chris-adam]
 
 
 1.3.1 (2026-08-14)
