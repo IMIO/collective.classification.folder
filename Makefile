@@ -66,7 +66,7 @@ robot: oneof-plone bin/buildout  ## run robot tests in headless firefox
 
 .PHONY: robot-server
 robot-server:  ## Starts robot server (layer=<layer name in testing.py>, default ACCEPTANCE)
-	# run a robot file against it with: bin/robot -v PLONE_MAJOR:$(firstword $(subst ., ,$(plone))) -v ZOPE_PORT:$(ZSERVER_PORT) src/collective/classification/folder/tests/robot/test_<feature>.robot
+	# run a robot file against it with: bin/robot -v ZOPE_PORT:$(ZSERVER_PORT) src/collective/classification/folder/tests/robot/test_<feature>.robot
 	# --no-reload: the reload watchdog restarts the server when a template is read
 	env ZSERVER_HOST=localhost ZSERVER_PORT=$(ZSERVER_PORT) LISTENER_PORT=$(LISTENER_PORT) bin/robot-server --no-reload -v collective.classification.folder.testing.$(or $(layer),ACCEPTANCE)
 
